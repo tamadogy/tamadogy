@@ -1,5 +1,5 @@
 
-# Hi there, I'm Adrian 👋
+# Hi there,👋
 
 ### Full-Stack Software Engineer | AI Automation & Backend Development
 
